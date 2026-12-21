@@ -19,7 +19,7 @@ Adafruit invests time and resources providing this open source code, please supp
 
 The LSM303 is a digital (I2C) accelerometer and digital compass (magnetometer) and accelerometer.  The accelerometer allows you to measure acceleration or direction towards the center or the earth or orthogonal axes.
 
-Information on the LSM303AGR can be found in the datasheet: http://www.adafruit.com/datasheets/LSM303AGRC.PDF
+Information on the LSM303AGR can be found in the datasheet: https://www.st.com/resource/en/datasheet/lsm303agr.pdf
 
 Information on the LSM303DLH can be found in the datasheet: http://www.adafruit.com/datasheets/LSM303DLHC.PDF
 
